@@ -1,0 +1,32 @@
+# Me
+
+- Sells: nothing yet. Learning SEO.
+- Offer draft: "I will get your business to the top page of Google within 90 days, guaranteed." Flag: a guarantee of rankings is a promise I cannot keep; wording not decided.
+- Target clients: chiropractors. Named clients or prospects: none yet.
+- Time zone: Africa/Johannesburg (SAST, UTC+2).
+- Campus: business campus (confirmed).
+- Day job: freelance field guide in Kruger National Park. Shifts about 04:00 to 16:00 or 16:00. Works 7 days a week, chooses days off. Quiet season now: no scheduled day-job work.
+- Once the business runs: less day-job work, more business work.
+- Weekdays: unknown beyond the above; changes each week.
+- Weekends: work a few hours morning and afternoon when off.
+- Puts off: outreach, content creation, working out.
+- Afraid to forget: important dates, important tasks, important things to do.
+- Waiting on anyone: none. Waiting on me: none.
+- Comes back every week or month:
+  - Outreach: 10 cold emails a day (daily, increase 10% every 2 to 3 weeks after the first weeks).
+  - Posting: frequency unknown.
+  - Google Business Profile: frequency unknown.
+  - Loom videos (for prospects who say yes): frequency unknown.
+  - Invoices: frequency unknown.
+- Fixed dates: none yet. You will tell me as they come up.
+- Tools I work in every day: unknown; to be told.
+- Connected:
+  - Gmail: read; act only on my yes each time.
+  - Google Calendar: read; act only on my yes each time.
+  - Google Drive, Google Sheets, Pipedrive: connected, not part of the brief.
+  - Vibe Prospecting: not connected.
+  - Seen in mail, not confirmed as used: OpenBot, Grok Bot, Apollo, LeadSnap, Cursor, GitHub.
+- Brief: 07:00 SAST daily, in chat and on Telegram. Telegram plugin failed to connect on 11 December 2026; not yet set up.
+- Brief contents: what got done, tasks scheduled and completed, what to do today, calendar.
+- Campus chat link for the weekly win post: unknown; ask at review.
+- Campus advice: none yet.
